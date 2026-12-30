@@ -4,7 +4,7 @@ const CONFIG = {
   host: process.env.MC_HOST || 'INDIA-MC.aternos.me',
   port: Number(process.env.MC_PORT || 49521),
   username: process.env.BOT_USERNAME || 'RudraAFK',
-  owner: process.env.OWNER_USERNAME || 'YOUR_MINECRAFT_NAME',
+  owner: process.env.OWNER_USERNAME || 'Rudra_Pro',
   version: '26.1',
   auth: 'offline'
 };
